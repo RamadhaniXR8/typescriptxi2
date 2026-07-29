@@ -17,3 +17,32 @@
  * - Bonus
  * - Final salary
  */
+
+let name: String
+let pokok: number
+let jam: number
+let tarif: number
+let gaji: number
+let upah: number
+let bonus: number
+
+name= "Dimas"
+pokok= 5000000
+jam= 12
+tarif=50000
+bonus=300000
+upah=jam*tarif
+
+console.log("Nama: "+ name)
+console.log("Upah Lembur: "+ upah)
+if (jam>=10) {
+    gaji= pokok+upah+bonus
+    console.log("Mendapat Bonus 300000")
+    console.log("gaji akhir: "+gaji)
+}
+else {
+    gaji=pokok+upah
+    console.log("gaji akhir: "+gaji)
+}
+
+

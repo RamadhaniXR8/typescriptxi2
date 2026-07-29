@@ -14,3 +14,41 @@
  * 3. Create the variable declarations using TypeScript.
  * 4. Display the student data using console.log.
  */
+
+// Step 1: Identify all values that should be stored as variables
+// - Student Name
+// - Student ID
+// - Assignments Score
+// - Midterm Exam Score
+// - Fianl Exam Score
+// - Attendance Score
+// - Extracurricular Participation
+
+//  Step 2: Determine the most appropriate data type for each variable.
+// - Student Name= String
+// - Student ID= String
+// - Assignments Score= Number
+// - Midterm Exam Score= Number
+// - Final Exam Score= Number
+// - Attendance Score= Number
+// - Extracurricular Participation
+
+// Step 3: Create the variable declarations using TypeScript.
+let studentName: String = "Nadia Putri";
+let studentID: String = "ST2026045";
+let Assignments: Number = 88.5;
+let Midtern: Number = 84;
+let Final: Number = 91.5;
+let Attendance: Number = 100;
+let Extracurricular: Boolean = true;
+
+// Step 4: Display the student data using console.log.
+console.log("Name: "+studentName);
+console.log("Student ID: "+ studentID);
+console.log("Assignments Score: "+ Assignments)
+console.log("Midtern Score: "+Midtern);
+console.log("Final Exam: "+ Final);
+console.log("Attandance Score: "+ Attendance)
+console.log("Extracurricular"+ Extracurricular)
+
+

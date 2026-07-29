@@ -14,3 +14,18 @@
  *  - Final payment
  * 2. Display the calculation results.
  */
+
+import { truncate } from "node:fs"
+
+let nasgor: number
+let air: number
+let osis: boolean= true
+nasgor=18000,
+air=5000
+let total_nasgor=3 * nasgor
+let total_air=2 * air
+let total=total_nasgor + total_air
+let diskon= 10000
+let final=total-diskon
+
+console.log("bayar: "+final);

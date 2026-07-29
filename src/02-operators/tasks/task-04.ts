@@ -22,3 +22,49 @@
  *  - Calculate the final payment.
 
  */
+interface peralatan{
+    harga : number;
+    jumlah : number;
+}
+
+const keyboard:peralatan={
+    harga : 850000,
+    jumlah : 1
+}
+const jumlah_keyboard= keyboard.harga*keyboard.jumlah
+console.log("Jumlah Harga Keyboard: "+jumlah_keyboard);
+
+const mouse:peralatan={
+    harga : 278000,
+    jumlah : 2
+}
+const jumlah_mouse= mouse.harga*mouse.jumlah
+console.log("Jumlah Harga Mouse: "+jumlah_mouse)
+
+const alas:peralatan={
+    harga : 120000,
+    jumlah : 1
+}
+
+const jumlah_alas= alas.harga*alas.jumlah
+console.log("Jumlah Harga Alas Mouse: "+jumlah_alas)
+
+const Total=jumlah_keyboard+jumlah_mouse+jumlah_alas
+console.log("Total: " +Total)
+let potongan=Total*10/100
+
+let Total_Bayar:number;
+let vvip: boolean=true;
+
+const Diskon=
+vvip===true
+
+if(Diskon){
+    console.log("Diskon: 10%")
+    Total_Bayar=Total-potongan;
+    console.log("Bayar: "+Total_Bayar)
+}
+else{
+    Total_Bayar=Total
+    console.log("Bayar: "+Total_Bayar)
+}

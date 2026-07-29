@@ -14,3 +14,22 @@
  * Task: Store and display the result in a variable named "isEligible"
 
  */
+
+let score: number
+let Attendance: number
+let Paid: boolean
+score=82
+Attendance=94
+Paid= true
+const isEligible=
+    score>=75&&
+    Attendance>=90&&
+    Paid===true;
+
+    if (isEligible) {
+        console.log("Lulus")
+    }
+    else{
+        console.log("tidak lulus")
+    }
+

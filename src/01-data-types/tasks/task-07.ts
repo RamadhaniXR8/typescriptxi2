@@ -11,3 +11,35 @@
  * 
  * display the registration data using console.log.
  */
+
+// siswa
+let id_siswa: string;
+let nama: string;
+let kelas: number;
+// cours
+let id_cours: string;
+let name_cours: string;
+let instructor: string;
+let time: string;
+// registration
+let date: Date;
+let pay: boolean;
+
+
+const registration= {
+    student: {
+    id_siswa: "009942343",
+    nama: "Haidar",
+    kelas:"11",
+    },
+
+    cours: {
+    id_cours: "0011",
+    name_cours: "MATICS",
+    instructor: "Hisyam",
+    time: "4h"
+    },
+
+    date: new Date("2026-07-32"),
+    pay: true
+    }

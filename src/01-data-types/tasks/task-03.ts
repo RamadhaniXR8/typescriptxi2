@@ -9,3 +9,35 @@
  * 
  * display the student data using console.log.
  */
+
+
+let id:string;
+let name: string;
+let age: number;
+let active: boolean;
+
+
+const siswa1= {
+    id:"TLK001",
+    name:"Arjuna Susila",
+    age:16,
+    active: false
+}
+
+const siswa2= {
+    id:"TLK002",
+    name:"Azka Azzam",
+    age:17,
+    active: true
+}
+
+const siswa3= {
+    id:"TLK003",
+    name:"Atta Khoirun",
+    age:16,
+    active: true
+}
+
+console.log("siswa 1: "+siswa1);
+console.log("siswa 2: "+siswa2);
+console.log("siswa 3: "+siswa3);
